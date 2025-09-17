@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.foto-perfil {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+.redes-sociais a {
+  margin: 10px;
+  text-decoration: none;
+  font-size: 18px;
+  color: #0077b5;
+}
+
+.redes-sociais a:hover {
+  color: #005582;
+}
+
+@media (max-width: 600px) {
+  .foto-perfil {
+    width: 120px;
+    height: 120px;
+  }
+}
